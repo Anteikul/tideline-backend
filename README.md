@@ -58,6 +58,8 @@ Edit [questions.json](questions.json) and run the start command again. Each ques
 
 The server won’t start if something is missing or an answer appears twice, and it tells you which question to fix.
 
+**Using AI?** [PROMPT.md](PROMPT.md) has a prompt that returns questions in this format and a second one that checks them.
+
 ## Change the rules
 
 | You want to | Change |

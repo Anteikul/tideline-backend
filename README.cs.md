@@ -58,6 +58,8 @@ Uprav [questions.json](questions.json) a znovu spusť stejný příkaz. Každá 
 
 Když něco chybí nebo se odpověď opakuje, server se nespustí a napíše, u které otázky je chyba.
 
+**Chceš otázky od AI?** V [PROMPT.md](PROMPT.md) je prompt, který je vrátí rovnou v tomhle formátu, a druhý na jejich kontrolu. Jsou anglicky, otázky ale umí česky, stačí vyplnit první tři řádky.
+
 ## Vlastní pravidla
 
 | Co chceš | Co upravit |
