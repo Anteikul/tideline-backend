@@ -1,0 +1,104 @@
+[
+  {
+    "question": {
+      "en": "Name a famous architect.",
+      "cs": "Jmenuj známého architekta nebo architektku.",
+      "sk": "Vymenuj jedného známeho architekta alebo architektku.",
+      "de": "Nenne einen berühmten Architekten oder eine Architektin.",
+      "pl": "Podaj nazwisko znanego architekta lub architektki."
+    },
+    "answers": [
+      ["Leonardo da Vinci/da Vinci/Leonardo", "Antoni Gaudí/Gaudí"],
+      ["Le Corbusier", "Norman Foster/Foster", "Zaha Hadid/Hadid"],
+      ["Jan Kaplický/Kaplický", "Renzo Piano/Piano", "Oscar Niemeyer/Niemeyer"],
+      ["Adolf Loos/Loos", "Andrea Palladio/Palladio"],
+      ["Josef Gočár/Gočár", "Carlo Scarpa/Scarpa"],
+      ["Jan Letzel/Letzel"]
+    ]
+  },
+  {
+    "question": {
+      "en": "Name a planet in our solar system.",
+      "cs": "Jmenuj planetu Sluneční soustavy.",
+      "sk": "Pomenuj planétu Slnečnej sústavy.",
+      "de": "Nenne einen Planeten unseres Sonnensystems.",
+      "pl": "Wymień planetę Układu Słonecznego."
+    },
+    "answers": [
+      ["Earth/Země/Zem/Erde/Ziemia", "Mars"],
+      ["Jupiter/Jowisz", "Saturn"],
+      ["Venus/Venuše/Venuša/Wenus"],
+      ["Mercury/Merkur/Merkury"],
+      ["Neptune/Neptun"],
+      ["Uranus/Uran"]
+    ]
+  },
+  {
+    "question": {
+      "en": "Name a chess piece.",
+      "cs": "Jmenuj šachovou figurku.",
+      "sk": "Pomenuj šachovú figúrku.",
+      "de": "Nenne eine Schachfigur.",
+      "pl": "Wymień figurę szachową."
+    },
+    "answers": [
+      ["King/Král/König/Król"],
+      ["Queen/Dáma/Královna/Dame/Hetman/Królowa"],
+      ["Pawn/Pěšec/Pešiak/Bauer/Pion/Pionek"],
+      ["Knight/Jezdec/Jazdec/Kůň/Kôň/Springer/Pferd/Skoczek/Koń"],
+      ["Rook/Věž/Veža/Turm/Wieża"],
+      ["Bishop/Střelec/Strelec/Läufer/Goniec"]
+    ]
+  },
+  {
+    "question": {
+      "en": "Name a continent.",
+      "cs": "Jmenuj světadíl.",
+      "sk": "Pomenuj svetadiel.",
+      "de": "Nenne einen Kontinent.",
+      "pl": "Wymień kontynent."
+    },
+    "answers": [
+      ["Europe/Evropa/Európa/Europa"],
+      ["Africa/Afrika/Afryka", "Asia/Asie/Ázia/Asien/Azja"],
+      ["North America/Severní Amerika/Severná Amerika/Nordamerika/Ameryka Północna"],
+      ["South America/Jižní Amerika/Južná Amerika/Südamerika/Ameryka Południowa"],
+      ["Australia/Austrálie/Austrália/Australien/Oceania/Oceánie/Oceánia/Ozeanien"],
+      ["Antarctica/Antarktida/Antarktis/Antarktyda"]
+    ]
+  },
+  {
+    "question": {
+      "en": "Name a color of the rainbow.",
+      "cs": "Jmenuj barvu duhy.",
+      "sk": "Pomenuj farbu dúhy.",
+      "de": "Nenne eine Farbe des Regenbogens.",
+      "pl": "Wymień kolor tęczy."
+    },
+    "answers": [
+      ["Red/Červená/Rot/Czerwony/Czerwona"],
+      ["Blue/Modrá/Blau/Niebieski/Niebieska", "Green/Zelená/Grün/Zielony/Zielona"],
+      ["Yellow/Žlutá/Žltá/Gelb/Żółty/Żółta"],
+      ["Orange/Oranžová/Pomarańczowy/Pomarańczowa"],
+      ["Violet/Purple/Fialová/Violett/Lila/Fioletowy/Fioletowa"],
+      ["Indigo/Indigová/Indygo"]
+    ]
+  },
+  {
+    "question": {
+      "en": "Name a string instrument.",
+      "cs": "Jmenuj strunný nástroj.",
+      "sk": "Pomenuj strunový nástroj.",
+      "de": "Nenne ein Saiteninstrument.",
+      "pl": "Wymień instrument strunowy."
+    },
+    "answers": [
+      ["Guitar/Kytara/Gitara/Gitarre", "Violin/Housle/Husle/Geige/Violine/Skrzypce"],
+      ["Cello/Violoncello/Violončelo/Wiolonczela", "Harp/Harfa/Harfe", "Ukulele"],
+      ["Double bass/Kontrabas/Kontrabass", "Viola/Bratsche/Altówka", "Banjo/Bendžo"],
+      ["Mandolin/Mandolína/Mandoline/Mandolina", "Lute/Loutna/Lutna/Laute/Lutnia"],
+      ["Balalaika/Balalajka/Bałałajka", "Sitar"],
+      ["Koto", "Shamisen/Šamisen"]
+    ]
+  }
+]

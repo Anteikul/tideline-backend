@@ -1,0 +1,23 @@
+name: Check backend
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run tests
+        run: python3 -m unittest
+      - name: Start together with the game
+        run: docker compose up --build --wait --wait-timeout 120
+      - name: Start a dive through the game server
+        run: |
+          curl -fsS http://127.0.0.1:3187/healthz | grep -q '"mode":"proxy"'
+          curl -fsS -H 'Content-Type: application/json' -d '{"locale":"cs"}' http://127.0.0.1:3187/api/start | grep -q 'Neobvyklá'
+      - name: Clean up
+        if: always()
+        run: docker compose down
