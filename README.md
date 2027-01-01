@@ -1,6 +1,6 @@
 # Tideline backend example
 
-A small backend for [Tideline](https://github.com/Anteikul/tideline), the pixel art word dive. It picks questions, runs the 15-second clock, checks answers and adds up the depth. Everything is in [server.py](server.py), written in Python with no packages to install. Take it as a starting point for your own.
+A small backend for [Tideline](https://github.com/Anteikul/tideline), the pixel art word dive inspired by [Krillion](https://krillion.io/). It picks questions, runs the 15-second clock, checks answers and adds up the depth. Everything is in [server.py](server.py), written in Python with no packages to install. Take it as a starting point for your own.
 
 [Česky](README.cs.md)
 
