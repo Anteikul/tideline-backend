@@ -48,15 +48,15 @@ class DiveTest(unittest.TestCase):
         self.rejects(409, "ready")
 
     def test_clock_decides(self):
-        self.clock = 60_000  # The cast takes as long as it takes, the question still gets 15 seconds.
-        self.assertEqual(self.move("ready")["remainingMs"], 15_000)
+        self.clock = 60_000  # The cast takes as long as it takes, the question still gets 30 seconds.
+        self.assertEqual(self.move("ready")["remainingMs"], 30_000)
         self.rejects(409, "next")
-        self.clock += 14_999
+        self.clock += 29_999
         self.assertEqual(self.move("answer", self.spelling(0))["remainingMs"], 1)
         self.clock += 5_000
-        self.assertEqual(self.move("next")["remainingMs"], 15_000)
+        self.assertEqual(self.move("next")["remainingMs"], 30_000)
         self.move("ready")
-        self.clock += 15_000
+        self.clock += 30_000
         self.assertEqual(self.move("answer", self.spelling(0))["status"], "timeout")
         self.move("next")
         self.assertTrue(self.state["history"][1]["timedOut"])

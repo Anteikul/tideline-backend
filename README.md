@@ -1,6 +1,6 @@
 # Tideline backend example
 
-A small backend for [Tideline](https://github.com/Anteikul/tideline), the pixel art word dive inspired by [Krillion](https://krillion.io/). It picks questions, runs the 15-second clock, checks answers and adds up the depth. Everything is in [server.py](server.py), written in Python with no packages to install. Take it as a starting point for your own.
+A small backend for [Tideline](https://github.com/Anteikul/tideline), the pixel art word dive inspired by [Krillion](https://krillion.io/). It picks questions, runs the 30-second clock, checks answers and adds up the depth. Everything is in [server.py](server.py), written in Python with no packages to install. Take it as a starting point for your own.
 
 [Česky](README.cs.md)
 
@@ -69,7 +69,7 @@ The server won’t start if something is missing or an answer appears twice, and
 | Change the depth of each tier | `METRES`, six increasing whole numbers up to 2200 |
 | Keep games after a restart | `Backend`, which now holds them in memory |
 
-The frontend expects five questions, 15 seconds each and six tiers, so keep those.
+The frontend expects five questions, 30 seconds each and six tiers, so keep those.
 
 ## How it talks to the game
 

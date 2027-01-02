@@ -1,6 +1,6 @@
 # Ukázkový backend pro Tideline
 
-Malý backend pro [Tideline](https://github.com/Anteikul/tideline), pixelartovou vědomostní hru pod hladinou inspirovanou hrou [Krillion](https://krillion.io/). Vybírá otázky, hlídá 15 sekund na odpověď, kontroluje odpovědi a počítá hloubku. Celý je v souboru [server.py](server.py), napsaný v Pythonu a bez balíčků k instalaci. Vezmi si ho jako základ pro vlastní.
+Malý backend pro [Tideline](https://github.com/Anteikul/tideline), pixelartovou vědomostní hru pod hladinou inspirovanou hrou [Krillion](https://krillion.io/). Vybírá otázky, hlídá 30 sekund na odpověď, kontroluje odpovědi a počítá hloubku. Celý je v souboru [server.py](server.py), napsaný v Pythonu a bez balíčků k instalaci. Vezmi si ho jako základ pro vlastní.
 
 [English](README.md)
 
@@ -69,7 +69,7 @@ Když něco chybí nebo se odpověď opakuje, server se nespustí a napíše, u 
 | Změnit hloubku jednotlivých stupňů | `METRES`, šest rostoucích celých čísel do 2200 |
 | Zachovat rozehrané hry po restartu | `Backend`, který je teď drží v paměti |
 
-Hra počítá s pěti otázkami, 15 sekundami na každou a šesti stupni, ty proto neměň.
+Hra počítá s pěti otázkami, 30 sekundami na každou a šesti stupni, ty proto neměň.
 
 ## Jak se domlouvá s hrou
 

@@ -9,9 +9,9 @@ import unicodedata
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-# The frontend expects five rounds, 15 seconds per question and six rarity tiers.
+# The frontend expects five rounds, 30 seconds per question and six rarity tiers.
 ROUNDS = 5
-QUESTION_MS = 15_000
+QUESTION_MS = 30_000
 METRES = (200, 400, 700, 1100, 1600, 2200)
 RARITIES = {
     "en": ("Common", "Uncommon", "Rare", "Epic", "Legendary", "Mythic"),

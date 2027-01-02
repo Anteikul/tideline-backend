@@ -10,7 +10,7 @@ Languages: en, cs
 Answers per topic: at least 60, or every answer if fewer exist
 
 Write questions for Tideline, a word game. The player sees a question, types one
-answer and has 15 seconds. Any correct answer counts, and rarer answers score more.
+answer and has 30 seconds. Any correct answer counts, and rarer answers score more.
 
 Return a JSON array with one object per topic, in exactly this shape:
 
@@ -40,7 +40,7 @@ Questions
 
 Answers
 - "answers" always has exactly six rows, ordered by how likely an ordinary player
-  is to think of the answer within 15 seconds:
+  is to think of the answer within 30 seconds:
   1. the first thing most people say
   2. well known
   3. takes a moment
